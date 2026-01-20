@@ -1,0 +1,101 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #fff8f0;
+}
+.header {
+  display: flex;
+  justify-content: space-evenly;
+  background-color: white;
+  padding: 20px;
+  height: 96px;
+}
+.header h1 {
+  font-weight: 500;
+  color: #e76f51;
+  font-family: "Times New Roman", Times, serif;
+  width: 276px;
+  height: 53px;
+}
+.header button {
+  background-color: #e76f51;
+  color: white;
+  border: 1px;
+  border-radius: 50px;
+  width: 165px;
+  height: 50px;
+  transition: all 0.3s;
+}
+button:hover {
+  transform: scale(1.1);
+}
+.link a {
+  color: #000000;
+  text-decoration: none;
+  margin: 10px;
+}
+nav {
+  padding-top: 20px;
+}
+.section1 {
+  position: relative;
+}
+.section1 img {
+  height: 960px;
+}
+.text-center {
+  position: absolute;
+  color: rgb(242, 242, 242);
+  text-align: center;
+  bottom: 25px;
+  border: 1px;
+  border-radius: 40px;
+  height: 500px;
+  right: 500px;
+  max-width: 400px;
+}
+.text-center h1 {
+  font-size: 40px;
+  font-family: "Times New Roman", Times, serif;
+}
+.text-center p {
+  font-size: smaller;
+  padding: 20px;
+}
+.text-center button {
+  background-color: #e76f51;
+  border: 0px;
+  width: 252px;
+  height: 63px;
+  border-radius: 20px;
+  color: #fff8f0;
+}
+footer {
+  background-color: #3c2f2f;
+  margin-top: 100px;
+  color: #ffffff;
+}
+.card1 {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 50px;
+}
+.card1 h3 {
+  color: #e76f51;
+  font-family: "Times New Roman", Times, serif;
+}
+.card1 p {
+  padding-top: 15px;
+  font-size: small;
+}
+.card2 {
+  text-align: center;
+  font-size: small;
+  border: 0px;
+  border-top: 20px white;
+  padding-bottom: 50px;
+}
